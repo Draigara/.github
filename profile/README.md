@@ -1,8 +1,8 @@
-# ![Draigara](logo-wordmark-lowercase.png)
+# ![Draigara](../logo-wordmark-lowercase.png)
 
 Draigara is building an open ecosystem for **Agentic Continuous Improvement (ACI)**: a way for organizations and developers to continuously discover, evaluate, improve, and govern the agentic resources used by AI coding tools.
 
-![Agentic Continuous Improvement](agentic-continuous-improvement.png)
+![Agentic Continuous Improvement](../agentic-continuous-improvement.png)
 
 At its core, Draigara works alongside **Agentic Package Management (APM)**. APM provides the packaging, versioning, dependency, and distribution model for resources such as skills, plugins, instructions, and knowledge. Draigara adds the intelligence and workflow around that ecosystem.
 
